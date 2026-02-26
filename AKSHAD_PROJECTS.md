@@ -14,6 +14,8 @@
 - **Status:** ✅ Complete
 - **Files:** Full client/server structure with components, routes, and API endpoints
 
+
+
 ### 2. Task Management App 📋
 - **Location:** `projects/task-management-app/`
 - **Tech Stack:** React, Socket.io, Node.js, MongoDB
